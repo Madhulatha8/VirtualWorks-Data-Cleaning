@@ -1,0 +1,15 @@
+Operation,Description,Rows Before,Rows After
+Duplicate removal,Removed 37 exact duplicate rows.,1251,1214
+Date conversion,Converted order_date to datetime format.,1214,1214
+Text standardization,Removed extra spaces and standardized text capitalization.,1214,1214
+City standardization,Standardized alternative city names.,1214,1214
+Category standardization,Standardized category names.,1214,1214
+Payment standardization,Standardized payment method names.,1214,1214
+Numeric conversion,"Converted quantity, unit_price, discount and rating to numeric formats.",1214,1214
+Discount standardization,Converted percentage values into decimal fractions.,1214,1214
+Price standardization,Removed currency symbols and commas from unit_price.,1214,1214
+Missing state handling,Filled missing states using the corresponding city mapping.,1214,1214
+Missing payment handling,Replaced missing payment methods with Unknown.,1214,1214
+Rating validation,Changed ratings outside the expected 1-5 range to missing values.,1214,1214
+Quantity validation,Identified 18 zero or negative quantities and retained them pending confirmation.,1214,1214
+Order ID validation,Identified repeated order IDs and retained their distinct records.,1214,1214
